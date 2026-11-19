@@ -1,4 +1,4 @@
-# Rogue Kaiju — vision (Shape complete 2026-11-12, awaiting his confirm)
+# Rogue Kaiju — vision (confirmed 2026-11-19: "good enough for now"; expect drastic changes from play feedback on early builds)
 
 ## Intent
 Play a giant monster smashing cities, Rampage-style, inside a roguelite run with a Slay-the-Spire-style route map. A defense force built to fight kaiju is the opposition. Original world.
