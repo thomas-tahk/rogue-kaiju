@@ -30,9 +30,9 @@ On my Windows PC I play one full run, from picking a monster to dying or beating
 - **View:** first build is a throwaway feel test — one city smash in grey-box 2D side, 2.5D (depth lanes), and low-poly 3D. He plays all three and picks.
 
 ## Assumptions (Research queue)
-- **Assumption:** Godot 4.7 handles all three view styles with CC0 stand-in art (Kenney city/character kits exist for 2D and 3D).
-- **Assumption:** the existing scaffold (2D side, climb, punch L/R/up, soldiers) can serve as the 2D feel-test version.
-- **Assumption:** a Windows build can be exported from cloud runs and handed to him as a download (GitHub release/artifact).
+- **Verified** (research/view-styles.md): Godot handles all three; Kenney CC0 3D city/character kits + 2D packs exist. **Open:** no giant-monster pack in either style, no confirmed side-view 2D city pack → monster built from shapes in code; 2D buildings keep scaffold placeholder art.
+- **Verified with gaps** (research/scaffold-audit.md): scaffold works as the 2D base; missing destruction %, restart, hit feel; bug: controls/soldiers stay live after death; smoke test never loads GameWorld.
+- **Verified, details open** (research/windows-export.md): headless `--export-release` on Linux works with export_presets.cfg + 4.7.2 templates; hand off as a GitHub Release asset; unsigned exe → SmartScreen 'Run anyway'. Template install path UNVERIFIED — first issue proves it.
 
 ## Scaffold cleanup when building
 - Strip P2 key bindings (`InputMapper.gd`, `PlayerMonster.gd`).
